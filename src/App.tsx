@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { FeatureDetailDrawer } from './components/FeatureDetailDrawer';
 import { FeatureExplorerView } from './components/FeatureExplorerView';
 import { FlashcardsView } from './components/FlashcardsView';
@@ -133,6 +134,8 @@ export default function App() {
         onToggleMastered={toggleMastered}
         onOpenLab={handleOpenLab}
       />
+      
+      <Analytics />
     </div>
   );
 }
