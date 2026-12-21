@@ -1,0 +1,6 @@
+{
+  "name": "FusionViva — EDM Practical Exam Guide",
+  "description": "Complete Autodesk Fusion 360 feature reference, interactive CAD visualizer, viva Q&A flashcards, keyboard shortcuts, and mock exam quiz for EDM practical exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
